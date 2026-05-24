@@ -1,0 +1,33 @@
+:root {    
+    --green-primary: #00C851;    
+    --green-accent: #4CAF50;
+}
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+.card { 
+    border-radius: 20px !important; 
+    transition: transform 0.2s; 
+}
+.card:hover { 
+    transform: translateY(-2px); 
+}
+.btn-success { 
+    background-color: var(--green-primary); 
+    border-color: var(--green-primary); 
+}
+.btn-success:hover { 
+    background-color: var(--green-accent); 
+    border-color: var(--green-accent); 
+}
+.shadow-sm { 
+    box-shadow: 0 2px 10px rgba(0,200,81,0.1) !important; 
+}
+.fs-1 { 
+    font-size: clamp(1.5rem, 5vw, 2.5rem); 
+} 
+/* Responsive font */
+@media (max-width: 768px) { 
+    .container { padding: 10px; } 
+    .row { margin: 0; } 
+}
