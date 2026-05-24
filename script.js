@@ -82,8 +82,8 @@ function showSection(sectionId) {
         document.getElementById('cardForm').onsubmit = function(e) {
             e.preventDefault();
             localStorage.setItem('cardDetails', JSON.stringify({
-                number: e.target[0].value,
-                holder: e.target[3].value
+                nickname: e.target[0].value,
+                holder: e.target[1].value
             }));
             showSection('activity');
         };
